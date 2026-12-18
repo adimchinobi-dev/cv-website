@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Contact page</title>
+    <meta name="description" content="A personal CV website showcasing my skills, education, and contact information.">
+    <meta name="author" content="Odoemele Adimchinobi">
+    <link rel="icon" href="../images/favicon-16x16.png" type="image/png" sizes="16x16">
+</head>
+<body>
+    <header id="header">
+        <h1>Odoemele Adimchinobi</h1>
+        <p>Have questions or want to get in touch? Here's how you can reach me.</p>
+        <nav>
+            <ul>
+                <li><a href="../index.html">About Me</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <hr>
+    <main id="content">
+        <h2>Contact me</h2>
+        <form action="mailto:adimchiodoemele@gmail.com" method="post" enctype="text/plain">
+            <fieldset>
+                <legend>Contact details</legend>
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name" required><br><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" placeholder="your.email@example.com" required><br><br>
+
+            <label for="phone">Phone:</label><br>
+            <input type="tel" id="phone" name="phone" maxlength="11" pattern="[0-9]{11}" required><br><br>
+            </fieldset>
+            <fieldset>
+                <legend>Feedback Details</legend>
+            <label for="reason">Reason for Contact:</label><br>
+            <select name="reason for contact" id="reason" required>
+                <option value="">Select a reason for contact</option>
+                <option value="general inquiry">General Inquiry</option>
+                <option value="job opportunity">Job Opportunity</option>
+                <option value="collaboration">Collaboration</option>
+                <option value="other">Other</option>
+            </select><br><br>
+
+            <label for="reply">Preferred Method of Reply:</label><br>
+            <input type="radio" id="reply_email" name="reply_method" value="email" required>
+            <label for="reply_email">Email</label><br>
+            <input type="radio" id="reply_phone" name="reply_method" value="phone" required>
+            <label for="reply_phone">Phone</label><br><br>
+
+            <label for="message">Message:</label><br>
+            <textarea id="message" name="message" rows="5" required></textarea><br><br>
+            </fieldset>
+            <P>
+            <input type="submit" value="Send">
+            <input type="reset" value="Reset">
+            </P>
+        </form>
+    </main>
+    <footer>
+        <p><a href="mailto:adimchiodoemele@gmail.com">Contact Me via Email</a></p>
+        <p><a href="https://www.linkedin.com/in/odoemele-adimchinobi-a35023448" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a> | <a href="https://github.com/adimchinobi-dev" target="_blank" rel="noopener noreferrer">View My GitHub Profile</a></p>
+        <p>&copy; 2024 Odoemele Adimchinobi. All rights reserved.</p>
+    </footer>
+</body>
+</html>
